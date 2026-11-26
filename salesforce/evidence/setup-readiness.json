@@ -1,0 +1,141 @@
+{
+  "checkedAt": "2026-11-26T10:44:27.373287+00:00",
+  "scope": "preparation_with_org",
+  "passed": true,
+  "checks": [
+    {
+      "check": "Node",
+      "passed": true,
+      "detail": "v24.22.3"
+    },
+    {
+      "check": "Salesforce CLI",
+      "passed": true,
+      "detail": "@salesforce/cli/2.159.7 darwin-arm64 node-v24.22.3"
+    },
+    {
+      "check": "Java",
+      "passed": true,
+      "detail": "openjdk version \"21.0.13.1\" 2026-11-17"
+    },
+    {
+      "check": "Python",
+      "passed": true,
+      "detail": "3.11.3"
+    },
+    {
+      "check": "VS Code command",
+      "passed": true,
+      "detail": "/Users/mshirikalovicloud.com/.local/bin/code"
+    },
+    {
+      "check": "Apex Java configuration",
+      "passed": true,
+      "detail": "/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home"
+    },
+    {
+      "check": "VS Code extensions",
+      "passed": true,
+      "detail": "all four recommended extensions installed"
+    },
+    {
+      "check": "Code Analyzer",
+      "passed": true,
+      "detail": "run command and severity gate available"
+    },
+    {
+      "check": "Metadata API pin",
+      "passed": true,
+      "detail": "API 68.0"
+    },
+    {
+      "check": "Fixture Case_Salesforce_Assignment.pdf",
+      "passed": true,
+      "detail": "matches original SHA-256"
+    },
+    {
+      "check": "Fixture planners.csv",
+      "passed": true,
+      "detail": "matches original SHA-256"
+    },
+    {
+      "check": "Fixture projects.csv",
+      "passed": true,
+      "detail": "matches original SHA-256"
+    },
+    {
+      "check": "Fixture commissions.csv",
+      "passed": true,
+      "detail": "matches original SHA-256"
+    },
+    {
+      "check": "Fixture planner_invoices.csv",
+      "passed": true,
+      "detail": "matches original SHA-256"
+    },
+    {
+      "check": "Fixture bulk_payload_200.json",
+      "passed": true,
+      "detail": "matches original SHA-256"
+    },
+    {
+      "check": "Rows planners.csv",
+      "passed": true,
+      "detail": "12"
+    },
+    {
+      "check": "Rows projects.csv",
+      "passed": true,
+      "detail": "51"
+    },
+    {
+      "check": "Rows commissions.csv",
+      "passed": true,
+      "detail": "45"
+    },
+    {
+      "check": "Rows planner_invoices.csv",
+      "passed": true,
+      "detail": "67"
+    },
+    {
+      "check": "Original bulk request",
+      "passed": true,
+      "detail": "original source/invoices envelope with 200 invoices"
+    },
+    {
+      "check": "Required statuses",
+      "passed": true,
+      "detail": "six exact values recorded"
+    },
+    {
+      "check": "Salesforce AI skills",
+      "passed": true,
+      "detail": "12 installed"
+    },
+    {
+      "check": "Locked npm dependencies",
+      "passed": true,
+      "detail": "4 exact versions with package-lock.json"
+    },
+    {
+      "check": "Connected org identity",
+      "passed": true,
+      "detail": "planner-dev: Developer Edition 00Dg700000Ry7VJEAZ"
+    },
+    {
+      "check": "Org default currency",
+      "passed": true,
+      "detail": "EUR"
+    }
+  ],
+  "applicationImplemented": false,
+  "apexTestsRun": false,
+  "coveragePercent": null,
+  "pending": [
+    "Confirm proposed business policies and PRJ-0412 approver",
+    "Build and test assignment application",
+    "Configure separate QA org for later clean deployment",
+    "Obtain liquidity vendor sandbox details for operational integration"
+  ]
+}

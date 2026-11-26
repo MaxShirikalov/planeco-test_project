@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Remaining_Net__c</fullName>
+    <description
+  >EUR net budget less reserved signed invoice contributions. Negative means over budget.</description>
+    <formula>Budget_Net__c - Used_Net__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText
+  >EUR net budget less reserved signed invoice contributions. Negative means over budget.</inlineHelpText>
+    <label>Remaining Net</label>
+    <precision>18</precision>
+    <scale>2</scale>
+    <type>Currency</type>
+</CustomField>

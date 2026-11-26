@@ -1,0 +1,28 @@
+{
+  "orgId": "00Dg700000Ry7VJEAZ",
+  "at": "2026-11-26T13:48:16.711466+00:00",
+  "checks": [
+    {
+      "kind": "concurrentSameIdentity",
+      "fixture": "DUP-31e017a6",
+      "overlapSeconds": 1.572,
+      "statuses": [
+        "DUPLICATE",
+        "READY_FOR_APPROVAL"
+      ],
+      "ledgerExposure": "150",
+      "cacheMatchesLedger": true
+    },
+    {
+      "kind": "concurrentBudget",
+      "fixture": "BUD-6869231e",
+      "overlapSeconds": 1.464,
+      "statuses": [
+        "READY_FOR_APPROVAL",
+        "NEEDS_PM_APPROVAL_OVER_BUDGET"
+      ],
+      "ledgerExposure": "1200",
+      "cacheMatchesLedger": true
+    }
+  ]
+}

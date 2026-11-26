@@ -1,0 +1,35 @@
+{
+  "source": "Supplied assignment files, copied unchanged from Downloads",
+  "files": [
+    {
+      "name": "Case_Salesforce_Assignment.pdf",
+      "bytes": 48008,
+      "sha256": "052fc288f5ba212d9688ea525edd110bf624430bb7d10bf29b344e898e3e0682"
+    },
+    {
+      "name": "planners.csv",
+      "bytes": 676,
+      "sha256": "07da166093a4d934219c480949a4f7d18158010c4044739dd3c996857e3fe6f0"
+    },
+    {
+      "name": "projects.csv",
+      "bytes": 1832,
+      "sha256": "016b01ad4b4dc729972b6cb7e0ca881693a67ab20d6f229ef4b7ba32475e5bbb"
+    },
+    {
+      "name": "commissions.csv",
+      "bytes": 1841,
+      "sha256": "adada1d3a2aeffd0abd3f7a7c95989913be244ec8c4856a4ba81467a0b4efdd6"
+    },
+    {
+      "name": "planner_invoices.csv",
+      "bytes": 3466,
+      "sha256": "ada05587d29cb39057bd2fcee15e2e5eed4b06aaaa113de37ad5cc43ddf2fe5b"
+    },
+    {
+      "name": "bulk_payload_200.json",
+      "bytes": 35249,
+      "sha256": "fcb2108979fac7193f43a74d631176bb3e03a7b321bf70c01c5f38ef93ded477"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "status": "verified_assignment_with_explicit_limits",
+  "at": "2026-11-26T14:04:31.642647+00:00",
+  "org": {
+    "alias": "planner-dev",
+    "orgId": "00Dg700000Ry7VJEAZ",
+    "myDomainUrl": "https://orgfarm-9472857123-dev-ed.develop.my.salesforce.com",
+    "organizationType": "Developer Edition",
+    "apiVersion": "68.0",
+    "requiredCurrency": "EUR",
+    "repositoryDestination": "local"
+  },
+  "deployment": {
+    "id": "0Afg700000LSeOGCA1",
+    "status": "Succeeded",
+    "testLevel": "RunLocalTests",
+    "components": 88,
+    "latestRegressionId": "0Afg700000LTKC9CAP",
+    "incrementalTestClassDeployed": true
+  },
+  "apex": {
+    "passed": 20,
+    "failed": 0,
+    "coveredLines": 546,
+    "totalLines": 576,
+    "coveragePercent": 94.79,
+    "components": [
+      {
+        "name": "PlannerInvoiceTrigger",
+        "covered": 1,
+        "total": 1
+      },
+      {
+        "name": "PlannerInvoiceRest",
+        "covered": 132,
+        "total": 154
+      },
+      {
+        "name": "PlannerInvoiceReview",
+        "covered": 65,
+        "total": 66
+      },
+      {
+        "name": "InvoiceRules",
+        "covered": 36,
+        "total": 36
+      },
+      {
+        "name": "PlannerInvoiceTriggerHandler",
+        "covered": 91,
+        "total": 91
+      },
+      {
+        "name": "InvoiceAccess",
+        "covered": 31,
+        "total": 36
+      },
+      {
+        "name": "InvoiceAssessmentService",
+        "covered": 87,
+        "total": 88
+      },
+      {
+        "name": "InvoiceLedgerSelector",
+        "covered": 46,
+        "total": 46
+      },
+      {
+        "name": "InvoiceRequestMapper",
+        "covered": 57,
+        "total": 58
+      }
+    ]
+  },
+  "lwc": {
+    "passed": 6,
+    "failed": 0,
+    "suites": 2
+  },
+  "governorMeasurements": [
+    {
+      "heapDeltaBytes": 776,
+      "cpuMs": 46,
+      "dmlStatements": 2,
+      "queries": 6,
+      "rows": 1
+    },
+    {
+      "heapDeltaBytes": 4868,
+      "cpuMs": 209,
+      "dmlStatements": 2,
+      "queries": 6,
+      "rows": 200
+    },
+    {
+      "heapDeltaBytes": 6092,
+      "cpuMs": 302,
+      "dmlStatements": 3,
+      "queries": 12,
+      "rows": 251
+    }
+  ],
+  "schema": {
+    "requiredPlannerAccountLookup": true,
+    "requiredProjectLookup": true,
+    "optionalCommission": true,
+    "canonicalOnlyUniqueKey": true,
+    "sixStatuses": [
+      "DUPLICATE",
+      "NO_COMMISSION",
+      "PROJECT_CANCELLED_REVIEW",
+      "CREDIT_NOTE",
+      "NEEDS_PM_APPROVAL_OVER_BUDGET",
+      "READY_FOR_APPROVAL"
+    ],
+    "currencyPrecision": 18,
+    "currencyScale": 2
+  },
+  "migration": {
+    "orgId": "00Dg700000Ry7VJEAZ",
+    "at": "2026-11-26T13:25:16.357185+00:00",
+    "planners": 12,
+    "projects": 50,
+    "commissions": 45,
+    "historyInserted": 67,
+    "historicalStatuses": {
+      "READY_FOR_APPROVAL": 48,
+      "CREDIT_NOTE": 1,
+      "NO_COMMISSION": 5,
+      "NEEDS_PM_APPROVAL_OVER_BUDGET": 4,
+      "PROJECT_CANCELLED_REVIEW": 4,
+      "DUPLICATE": 5
+    },
+    "c038": {
+      "Used_Net__c": 850,
+      "Remaining_Net__c": 50
+    },
+    "historyReconciled": true
+  },
+  "resumeVerified": true,
+  "httpChecks": [
+    {
+      "kind": "original200",
+      "httpStatus": 200,
+      "inputCount": 200,
+      "committedIds": 199,
+      "counts": {
+        "NEEDS_PM_APPROVAL_OVER_BUDGET": 159,
+        "READY_FOR_APPROVAL": 26,
+        "PROJECT_CANCELLED_REVIEW": 13,
+        "DUPLICATE": 1,
+        "ERROR": 1
+      },
+      "allReturnedIdsVerified": true,
+      "rawSha256": "fcb2108979fac7193f43a74d631176bb3e03a7b321bf70c01c5f38ef93ded477",
+      "exposureBefore": "98300",
+      "exposureAfter": "130600",
+      "usedExistingReceipt": false
+    },
+    {
+      "kind": "replay",
+      "httpStatus": 200,
+      "inputCount": 200,
+      "committedIds": 199,
+      "counts": {
+        "DUPLICATE": 199,
+        "ERROR": 1
+      },
+      "allReturnedIdsVerified": true,
+      "rawSha256": "fcb2108979fac7193f43a74d631176bb3e03a7b321bf70c01c5f38ef93ded477",
+      "exposureBefore": "130600",
+      "exposureAfter": "130600",
+      "usedExistingReceipt": false
+    },
+    {
+      "kind": "concurrentSameIdentity",
+      "fixture": "DUP-881b76cd",
+      "overlapSeconds": 2.088,
+      "statuses": [
+        "READY_FOR_APPROVAL",
+        "DUPLICATE"
+      ],
+      "ledgerExposure": "100",
+      "cacheMatchesLedger": true
+    },
+    {
+      "kind": "concurrentBudget",
+      "fixture": "BUD-479b0503",
+      "overlapSeconds": 1.786,
+      "statuses": [
+        "NEEDS_PM_APPROVAL_OVER_BUDGET",
+        "READY_FOR_APPROVAL"
+      ],
+      "ledgerExposure": "1200",
+      "cacheMatchesLedger": true
+    },
+    {
+      "kind": "concurrentSameIdentity",
+      "fixture": "DUP-31e017a6",
+      "overlapSeconds": 1.572,
+      "statuses": [
+        "DUPLICATE",
+        "READY_FOR_APPROVAL"
+      ],
+      "ledgerExposure": "150",
+      "cacheMatchesLedger": true
+    },
+    {
+      "kind": "concurrentBudget",
+      "fixture": "BUD-6869231e",
+      "overlapSeconds": 1.464,
+      "statuses": [
+        "READY_FOR_APPROVAL",
+        "NEEDS_PM_APPROVAL_OVER_BUDGET"
+      ],
+      "ledgerExposure": "1200",
+      "cacheMatchesLedger": true
+    }
+  ],
+  "staticAnalysis": {
+    "engines": [
+      "pmd",
+      "eslint"
+    ],
+    "selector": "Recommended",
+    "critical": 0,
+    "high": 0,
+    "moderate": 20,
+    "low": 47,
+    "note": "Remaining complexity/parameter-style, ApexDoc and Jest adapter findings are recorded; this is not a claim of zero findings."
+  },
+  "fixtureSha256": {
+    "Case_Salesforce_Assignment.pdf": "052fc288f5ba212d9688ea525edd110bf624430bb7d10bf29b344e898e3e0682",
+    "bulk_payload_200.json": "fcb2108979fac7193f43a74d631176bb3e03a7b321bf70c01c5f38ef93ded477",
+    "commissions.csv": "adada1d3a2aeffd0abd3f7a7c95989913be244ec8c4856a4ba81467a0b4efdd6",
+    "planner_invoices.csv": "ada05587d29cb39057bd2fcee15e2e5eed4b06aaaa113de37ad5cc43ddf2fe5b",
+    "planners.csv": "07da166093a4d934219c480949a4f7d18158010c4044739dd3c996857e3fe6f0",
+    "projects.csv": "016b01ad4b4dc729972b6cb7e0ca881693a67ab20d6f229ef4b7ba32475e5bbb"
+  },
+  "uiEvidence": "P09-ui.json",
+  "unverified": [
+    "Clean second-org installation (optional)",
+    "Separately authenticated restricted-persona HTTP sessions",
+    "Synthetic unexpected-failure injection after an HTTP write",
+    "Four hours of candidate development and one hour of discussion preparation"
+  ],
+  "futureWork": [
+    "Confirmed source PM mappings and policy sign-off",
+    "Versioned budget amendments and immutable decision history",
+    "Automatic invalidation after project/approver changes",
+    "Native ApprovalProcess and optional Screen Flow",
+    "Vendor-enforced holds, idempotent payment outbox and settlement reconciliation"
+  ],
+  "scope": {
+    "nativeApprovalProcess": false,
+    "controlledReviewCommand": true,
+    "realPayments": false,
+    "gitRemote": false,
+    "restrictedPersonas": "Salesforce System.runAs tests with real permission sets; not separate HTTP sessions"
+  }
+}

@@ -1,0 +1,62 @@
+<template>
+  <lightning-quick-action-panel header="Review planner invoice">
+    <p class="slds-m-bottom_medium">
+      The server rechecks the current budget, project, and assigned reviewer.
+      Approval keeps payment on hold.
+    </p>
+    <lightning-record-view-form
+      record-id={recordId}
+      object-api-name="Planner_Invoice__c"
+    >
+      <lightning-output-field
+        field-name="Invoice_Number__c"
+      ></lightning-output-field>
+      <lightning-output-field
+        field-name="Assessment_Status__c"
+      ></lightning-output-field>
+      <lightning-output-field
+        field-name="Amount_Net__c"
+      ></lightning-output-field>
+      <lightning-output-field
+        field-name="Commission__c"
+      ></lightning-output-field>
+      <lightning-output-field
+        field-name="Approval_Status__c"
+      ></lightning-output-field>
+    </lightning-record-view-form>
+    <lightning-combobox
+      label="Decision"
+      value={action}
+      options={options}
+      onchange={handleAction}
+      disabled={busy}
+    ></lightning-combobox>
+    <lightning-textarea
+      label="Reason"
+      value={note}
+      onchange={handleNote}
+      required
+      max-length="255"
+      disabled={busy}
+    ></lightning-textarea>
+    <template lwc:if={error}
+      ><p role="alert" class="slds-text-color_error slds-m-top_small">
+        {error}
+      </p></template
+    >
+    <div slot="footer">
+      <lightning-button
+        label="Cancel"
+        onclick={cancel}
+        disabled={busy}
+      ></lightning-button>
+      <lightning-button
+        class="slds-m-left_small"
+        variant="brand"
+        label="Record decision"
+        onclick={save}
+        disabled={busy}
+      ></lightning-button>
+    </div>
+  </lightning-quick-action-panel>
+</template>

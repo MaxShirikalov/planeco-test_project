@@ -1,0 +1,28 @@
+{
+  "basis": "Independent case analysis under config/decisions.json proposed policy; not Apex test evidence",
+  "historicalCsv": {
+    "input": 67,
+    "READY_FOR_APPROVAL": 48,
+    "CREDIT_NOTE": 1,
+    "NO_COMMISSION": 5,
+    "NEEDS_PM_APPROVAL_OVER_BUDGET": 4,
+    "PROJECT_CANCELLED_REVIEW": 4,
+    "DUPLICATE": 5
+  },
+  "bulkWithEmptyHistory": {
+    "input": 200,
+    "READY_FOR_APPROVAL": 174,
+    "NEEDS_PM_APPROVAL_OVER_BUDGET": 11,
+    "PROJECT_CANCELLED_REVIEW": 13,
+    "DUPLICATE": 1,
+    "errors": 1
+  },
+  "bulkAfterHistoricalCsv": {
+    "input": 200,
+    "READY_FOR_APPROVAL": 26,
+    "NEEDS_PM_APPROVAL_OVER_BUDGET": 159,
+    "PROJECT_CANCELLED_REVIEW": 13,
+    "DUPLICATE": 1,
+    "errors": 1
+  }
+}

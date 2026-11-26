@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Canonical_Key__c</fullName>
+    <description
+  >SHA-256 of planner and normalized number. Populated on canonical rows only.</description>
+    <inlineHelpText
+  >SHA-256 of planner and normalized number. Populated on canonical rows only.</inlineHelpText>
+    <label>Canonical Key</label>
+    <length>64</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>true</unique>
+</CustomField>

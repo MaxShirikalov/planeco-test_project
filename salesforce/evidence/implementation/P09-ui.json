@@ -1,0 +1,16 @@
+{
+  "orgId": "00Dg700000Ry7VJEAZ",
+  "browser": "Chrome native UI",
+  "verified": [
+    "Planner Finance launches from app search",
+    "Four app navigation tabs visible",
+    "Six assessment list views visible",
+    "Ready For Approval list shows source fields",
+    "Invoice Review action loads correct invoice, amount and state",
+    "Unresolved routing approval displays server error and leaves record Pending",
+    "Commission LWC displays C-027 budget 3200, usage 5300 and remaining -2100 after bulk"
+  ],
+  "nativeApprovalProcess": false,
+  "approvalAuthority": "PlannerInvoiceReview controlled command with decision actor, time and note",
+  "restriction": "Source PM users remain unmapped and all source projects held. Persona checks use isolated System.runAs tests."
+}

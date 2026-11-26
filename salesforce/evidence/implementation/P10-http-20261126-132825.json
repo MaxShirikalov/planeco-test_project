@@ -1,0 +1,61 @@
+{
+  "orgId": "00Dg700000Ry7VJEAZ",
+  "at": "2026-11-26T13:28:25.346162+00:00",
+  "checks": [
+    {
+      "kind": "original200",
+      "httpStatus": 200,
+      "inputCount": 200,
+      "committedIds": 199,
+      "counts": {
+        "NEEDS_PM_APPROVAL_OVER_BUDGET": 159,
+        "READY_FOR_APPROVAL": 26,
+        "PROJECT_CANCELLED_REVIEW": 13,
+        "DUPLICATE": 1,
+        "ERROR": 1
+      },
+      "allReturnedIdsVerified": true,
+      "rawSha256": "fcb2108979fac7193f43a74d631176bb3e03a7b321bf70c01c5f38ef93ded477",
+      "exposureBefore": "98300",
+      "exposureAfter": "130600",
+      "usedExistingReceipt": false
+    },
+    {
+      "kind": "replay",
+      "httpStatus": 200,
+      "inputCount": 200,
+      "committedIds": 199,
+      "counts": {
+        "DUPLICATE": 199,
+        "ERROR": 1
+      },
+      "allReturnedIdsVerified": true,
+      "rawSha256": "fcb2108979fac7193f43a74d631176bb3e03a7b321bf70c01c5f38ef93ded477",
+      "exposureBefore": "130600",
+      "exposureAfter": "130600",
+      "usedExistingReceipt": false
+    },
+    {
+      "kind": "concurrentSameIdentity",
+      "fixture": "DUP-881b76cd",
+      "overlapSeconds": 2.088,
+      "statuses": [
+        "READY_FOR_APPROVAL",
+        "DUPLICATE"
+      ],
+      "ledgerExposure": "100",
+      "cacheMatchesLedger": true
+    },
+    {
+      "kind": "concurrentBudget",
+      "fixture": "BUD-479b0503",
+      "overlapSeconds": 1.786,
+      "statuses": [
+        "NEEDS_PM_APPROVAL_OVER_BUDGET",
+        "READY_FOR_APPROVAL"
+      ],
+      "ledgerExposure": "1200",
+      "cacheMatchesLedger": true
+    }
+  ]
+}

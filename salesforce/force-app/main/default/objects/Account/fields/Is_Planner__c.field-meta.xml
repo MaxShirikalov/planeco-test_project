@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_Planner__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description
+  >Identifies a planner account eligible for invoice ingestion.</description>
+    <inlineHelpText
+  >Identifies a planner account eligible for invoice ingestion.</inlineHelpText>
+    <label>Is Planner</label>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,7 @@
+{
+  "scannedTextFiles": 187,
+  "secretFindings": [],
+  "rawFixtureDiff": false,
+  "benchmarkInvoicesAfterRollback": 0,
+  "note": "Secrets check covers tracked and unignored workspace files; no token values are printed."
+}

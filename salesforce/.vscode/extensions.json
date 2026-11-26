@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "salesforce.salesforcedx-vscode",
+    "salesforce.sfdx-code-analyzer-vscode",
+    "esbenp.prettier-vscode",
+    "openai.chatgpt"
+  ]
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Invoice_Date__c</fullName>
+    <description
+  >Source invoice date, including future dates supplied by the case.</description>
+    <inlineHelpText
+  >Source invoice date, including future dates supplied by the case.</inlineHelpText>
+    <label>Invoice Date</label>
+    <required>true</required>
+    <type>Date</type>
+</CustomField>

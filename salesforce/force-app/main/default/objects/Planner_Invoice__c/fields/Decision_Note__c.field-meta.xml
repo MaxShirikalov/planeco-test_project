@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Decision_Note__c</fullName>
+    <description>Required reason for an authorized review or void.</description>
+    <inlineHelpText
+  >Required reason for an authorized review or void.</inlineHelpText>
+    <label>Decision Note</label>
+    <required>false</required>
+    <type>TextArea</type>
+</CustomField>

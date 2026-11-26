@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Routing_Hold__c</fullName>
+    <defaultValue>true</defaultValue>
+    <description
+  >Keep enabled while the approver is unresolved. Approval is blocked while held.</description>
+    <inlineHelpText
+  >Keep enabled while the approver is unresolved. Approval is blocked while held.</inlineHelpText>
+    <label>Routing Hold</label>
+    <trackHistory>true</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

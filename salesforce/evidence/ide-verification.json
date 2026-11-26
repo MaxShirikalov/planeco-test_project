@@ -1,0 +1,21 @@
+{
+  "verifiedAt": "2026-11-26T10:57:57.017113+00:00",
+  "workspace": "Planner Invoice Assignment.code-workspace",
+  "salesforceDefaultOrgDisplayed": "planner-dev",
+  "codexComposerVisible": true,
+  "codexAuthentication": "ChatGPT login verified",
+  "task": "Assignment: check local setup",
+  "taskResult": "Command Succeeded; Preparation checks passed",
+  "analyzerPlugin": "5.16.0",
+  "pmdRuleDiscovery": {
+    "rule": "ApexCRUDViolation",
+    "engine": "pmd",
+    "severity": "2 (High)",
+    "result": "loaded successfully"
+  },
+  "originalFixtureIndexHashes": {
+    "count": 6,
+    "mismatches": 0
+  },
+  "applicationTestsRun": false
+}

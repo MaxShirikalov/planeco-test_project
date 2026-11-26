@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-11-26",
+  "scope": "project development dependencies",
+  "command": "npm audit --json",
+  "counts": {
+    "info": 0,
+    "low": 3,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0
+  },
+  "affected": [
+    "@babel/core",
+    "@lwc/compiler",
+    "@salesforce/sfdx-lwc-jest"
+  ],
+  "advisory": "https://github.com/advisories/GHSA-4x5r-pxfx-6jf8",
+  "directPackage": "@salesforce/sfdx-lwc-jest@7.9.0",
+  "vendorFix": "8.0.0, currently prerelease dist-tag; latest stable is 7.9.0",
+  "action": "Keep stable tooling; review vendor update and rerun audit before optional LWC implementation"
+}

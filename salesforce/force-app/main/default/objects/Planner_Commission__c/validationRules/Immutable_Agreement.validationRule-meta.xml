@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Immutable_Agreement</fullName>
+    <active>true</active>
+    <description
+  >Existing agreements are immutable in this MVP. Discuss a versioned budget amendment before changing them.</description>
+    <errorConditionFormula
+  >AND(NOT(ISNEW()), OR(ISCHANGED(Planner__c), ISCHANGED(Project__c), ISCHANGED(Service_Code__c), ISCHANGED(Budget_Net__c), ISCHANGED(Commission_Match_Key__c), ISCHANGED(Commission_External_ID__c)))</errorConditionFormula>
+    <errorMessage
+  >Existing agreements are immutable in this MVP. Discuss a versioned budget amendment before changing them.</errorMessage>
+</ValidationRule>

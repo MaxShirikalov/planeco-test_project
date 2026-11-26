@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PM__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description
+  >Assign an actual Salesforce user only after confirming source ownership.</description>
+    <inlineHelpText
+  >Assign an actual Salesforce user only after confirming source ownership.</inlineHelpText>
+    <label>Project Manager</label>
+    <referenceTo>User</referenceTo>
+    <relationshipLabel>Managed Projects</relationshipLabel>
+    <relationshipName>Managed_Projects</relationshipName>
+    <required>false</required>
+    <type>Lookup</type>
+</CustomField>

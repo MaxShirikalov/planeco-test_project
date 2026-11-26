@@ -1,0 +1,10 @@
+data/raw/**
+data/generated/**
+evidence/**
+node_modules/**
+package-lock.json
+**/staticresources/**
+.localdevserver
+.sfdx
+.sf
+coverage/

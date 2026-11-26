@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Project__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <description
+  >Project supports assignment reconciliation and controlled invoice assessment.</description>
+    <inlineHelpText
+  >Maintained by the assignment service; consult the implementation guide before changing it.</inlineHelpText>
+    <label>Project</label>
+    <referenceTo>Project__c</referenceTo>
+    <relationshipLabel>Planner Invoices</relationshipLabel>
+    <relationshipName>Planner_Invoices</relationshipName>
+    <required>true</required>
+    <type>Lookup</type>
+</CustomField>

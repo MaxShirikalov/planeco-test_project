@@ -1,0 +1,23 @@
+{
+  "name": "planner-invoice-assignment",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Preparation for the planner commission and invoice Salesforce case",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "setup:check": "python3 scripts/check_setup.py",
+    "setup:org": "python3 scripts/check_setup.py --require-org",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test:lwc": "sfdx-lwc-jest",
+    "test:lwc:watch": "sfdx-lwc-jest --watch"
+  },
+  "devDependencies": {
+    "@prettier/plugin-xml": "3.4.2",
+    "@salesforce/sfdx-lwc-jest": "7.9.0",
+    "prettier": "3.10.1",
+    "prettier-plugin-apex": "2.4.0"
+  }
+}

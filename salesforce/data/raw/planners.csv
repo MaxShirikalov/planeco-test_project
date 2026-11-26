@@ -1,0 +1,13 @@
+planner_id,name,billing_email
+PL-01,Nordlicht Structural,billing@nordlicht-structural.example
+PL-02,Weber Engineering,accounts@weber-engineering.example
+PL-03,Kaya Structural,office@kaya-structural.example
+PL-04,Lopes Architecture,faturas@lopes-arq.example
+PL-05,Elbe Fire Safety,invoice@elbe-fire.example
+PL-06,Hartmann Engineers,rechnung@hartmann-eng.example
+PL-07,South Statics,office@south-statics.example
+PL-08,Kessler Planning,billing@kessler-planning.example
+PL-09,Moeller & Partner,ap@moeller-partner.example
+PL-10,Rau Architects,studio@rau-arch.example
+PL-11,Baltic Thermal,invoices@baltic-thermal.example
+PL-12,Isar Surveying,office@isar-survey.example

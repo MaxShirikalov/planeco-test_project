@@ -1,0 +1,4 @@
+*.pdf binary
+*.docx binary
+# Preserve original fixture bytes, including CRLF and deliberate whitespace.
+salesforce/data/raw/** -text -diff

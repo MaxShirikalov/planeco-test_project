@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Commission_External_ID__c</fullName>
+    <description
+  >Commission External ID supports assignment reconciliation and controlled invoice assessment.</description>
+    <externalId>true</externalId>
+    <inlineHelpText
+  >Maintained by the assignment service; consult the implementation guide before changing it.</inlineHelpText>
+    <label>Commission External ID</label>
+    <length>50</length>
+    <required>true</required>
+    <type>Text</type>
+    <unique>true</unique>
+</CustomField>

@@ -1,0 +1,7 @@
+{
+  "folders": [{ "name": "Planner Invoice Salesforce", "path": "salesforce" }],
+  "settings": {
+    "git.openRepositoryInParentFolders": "always",
+    "xml.preferences.showSchemaDocumentationType": "none"
+  }
+}

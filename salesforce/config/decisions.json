@@ -1,0 +1,55 @@
+{
+  "state": "proposed_for_interview_discussion",
+  "currency": "EUR",
+  "amountBasis": "net",
+  "requiredStatuses": [
+    "DUPLICATE",
+    "NO_COMMISSION",
+    "PROJECT_CANCELLED_REVIEW",
+    "CREDIT_NOTE",
+    "NEEDS_PM_APPROVAL_OVER_BUDGET",
+    "READY_FOR_APPROVAL"
+  ],
+  "proposedPrecedence": [
+    "DUPLICATE",
+    "NO_COMMISSION",
+    "PROJECT_CANCELLED_REVIEW",
+    "CREDIT_NOTE",
+    "NEEDS_PM_APPROVAL_OVER_BUDGET",
+    "READY_FOR_APPROVAL"
+  ],
+  "invoiceIdentity": {
+    "fields": ["planner_id", "invoice_number"],
+    "normalization": "remove_all_whitespace_then_uppercase",
+    "canonicalKey": "unique_only_on_canonical_row",
+    "duplicateAuditKey": null
+  },
+  "commissionMatch": ["planner_id", "project_id", "service"],
+  "proposedExposure": {
+    "include": [
+      "READY_FOR_APPROVAL",
+      "NEEDS_PM_APPROVAL_OVER_BUDGET",
+      "CREDIT_NOTE"
+    ],
+    "exclude": ["DUPLICATE", "NO_COMMISSION", "PROJECT_CANCELLED_REVIEW"],
+    "credits": "signed_amount_reduces_exposure",
+    "overBudget": "running_exposure_strictly_greater_than_budget",
+    "ordering": "source_order_within_request_and_documented_stable_order_for_rebuild"
+  },
+  "projectPmConflicts": {
+    "PRJ-0412": {
+      "sourceLines": [44, 52],
+      "values": ["Tessa", "Jana"],
+      "resolution": null,
+      "routing": "hold_until_resolved"
+    }
+  },
+  "unknownProject": "per_item_error_without_fabricating_project",
+  "futureFixtureDates": "allow_supplied_2026-12-01_dates",
+  "outOfScopeForPreparation": [
+    "business_metadata",
+    "apex_implementation",
+    "data_loading",
+    "real_payment_integration"
+  ]
+}

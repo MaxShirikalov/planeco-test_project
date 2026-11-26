@@ -1,0 +1,12 @@
+{
+  "packageDirectories": [
+    {
+      "path": "force-app",
+      "default": true
+    }
+  ],
+  "name": "planner-invoice-assignment",
+  "namespace": "",
+  "sfdcLoginUrl": "https://orgfarm-9472857123-dev-ed.develop.my.salesforce.com",
+  "sourceApiVersion": "68.0"
+}

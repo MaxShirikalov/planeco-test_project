@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Assessment_Status__c</fullName>
+    <description
+  >Assessment Status supports assignment reconciliation and controlled invoice assessment.</description>
+    <inlineHelpText
+  >Maintained by the assignment service; consult the implementation guide before changing it.</inlineHelpText>
+    <label>Assessment Status</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>DUPLICATE</fullName>
+                <default>false</default>
+                <label>DUPLICATE</label>
+            </value>
+            <value>
+                <fullName>NO_COMMISSION</fullName>
+                <default>false</default>
+                <label>NO_COMMISSION</label>
+            </value>
+            <value>
+                <fullName>PROJECT_CANCELLED_REVIEW</fullName>
+                <default>false</default>
+                <label>PROJECT_CANCELLED_REVIEW</label>
+            </value>
+            <value>
+                <fullName>CREDIT_NOTE</fullName>
+                <default>false</default>
+                <label>CREDIT_NOTE</label>
+            </value>
+            <value>
+                <fullName>NEEDS_PM_APPROVAL_OVER_BUDGET</fullName>
+                <default>false</default>
+                <label>NEEDS_PM_APPROVAL_OVER_BUDGET</label>
+            </value>
+            <value>
+                <fullName>READY_FOR_APPROVAL</fullName>
+                <default>false</default>
+                <label>READY_FOR_APPROVAL</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,17 @@
+.DS_Store
+tmp/
+**/__pycache__/
+**/.sf/
+**/.sfdx/
+**/node_modules/
+**/.env
+**/.env.*
+!**/.env.example
+**/coverage/
+**/*.log
+**/*auth*.json
+**/*.key
+**/*.pem
+salesforce/data/generated/
+salesforce/evidence/local/
+output/documents/archive/

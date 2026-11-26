@@ -1,0 +1,55 @@
+{
+  "deployId": "0Afg700000LT3knCAD",
+  "passed": 14,
+  "failed": 0,
+  "components": [
+    {
+      "name": "PlannerInvoiceTrigger",
+      "covered": 1,
+      "total": 1
+    },
+    {
+      "name": "PlannerInvoiceRest",
+      "covered": 73,
+      "total": 79
+    },
+    {
+      "name": "PlannerInvoiceReview",
+      "covered": 33,
+      "total": 34
+    },
+    {
+      "name": "InvoiceRules",
+      "covered": 19,
+      "total": 19
+    },
+    {
+      "name": "PlannerInvoiceTriggerHandler",
+      "covered": 48,
+      "total": 48
+    },
+    {
+      "name": "InvoiceAccess",
+      "covered": 14,
+      "total": 15
+    },
+    {
+      "name": "InvoiceAssessmentService",
+      "covered": 55,
+      "total": 56
+    },
+    {
+      "name": "InvoiceLedgerSelector",
+      "covered": 32,
+      "total": 32
+    },
+    {
+      "name": "InvoiceRequestMapper",
+      "covered": 31,
+      "total": 31
+    }
+  ],
+  "covered": 306,
+  "total": 315,
+  "coveragePercent": 97.14
+}

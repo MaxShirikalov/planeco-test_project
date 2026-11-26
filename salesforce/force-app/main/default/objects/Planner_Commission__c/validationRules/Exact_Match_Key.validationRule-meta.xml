@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Exact_Match_Key</fullName>
+    <active>true</active>
+    <description
+  >Commission Match Key must contain the exact planner, project and service.</description>
+    <errorConditionFormula
+  >Commission_Match_Key__c &lt;&gt; CASESAFEID(Planner__c) &amp; "|" &amp; CASESAFEID(Project__c) &amp; "|" &amp; TEXT(Service_Code__c)</errorConditionFormula>
+    <errorMessage
+  >Commission Match Key must contain the exact planner, project and service.</errorMessage>
+</ValidationRule>

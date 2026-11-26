@@ -1,0 +1,25 @@
+{
+  "at": "2026-11-26T14:13:42.729036+00:00",
+  "documents": [
+    {
+      "path": "output/documents/salesforce_implementation_and_ai_setup_guide.docx",
+      "pages": 8,
+      "sha256": "cb564b5fefe677302fc85efba32d24a72e5116ae438f619a369f42ba6adc9c29",
+      "allPagesVisuallyInspected": true,
+      "renderFolder": "tmp/delivery-verified-guide"
+    },
+    {
+      "path": "output/documents/salesforce_interview_answers_and_demo.docx",
+      "pages": 3,
+      "sha256": "8ee78f9ff746e292529cac8f67ef348ddc1c2ac6ea122b5321e7fd1f2abcdd9d",
+      "allPagesVisuallyInspected": true,
+      "renderFolder": "tmp/delivery-verified-discussion"
+    }
+  ],
+  "finalHttpSmoke": {
+    "status": 200,
+    "createdRows": 0
+  },
+  "manualBrowserTakeoverPending": false,
+  "remainingLimits": "See final-readiness.json; no clean second org, restricted-role HTTP, vendor payment or candidate-time claim."
+}

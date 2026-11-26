@@ -1,0 +1,20 @@
+{
+  "repository": "https://github.com/forcedotcom/sf-skills",
+  "commit": "b09f91fe832e19b1f8c5eddd3bfb418640d997b4",
+  "installedAt": "2026-11-26",
+  "installation": "Codex standalone skills; no Salesforce plugin hooks or retired DX MCP server",
+  "skills": [
+    "platform-apex-generate",
+    "platform-apex-test-generate",
+    "platform-apex-test-run",
+    "platform-custom-object-generate",
+    "platform-custom-field-generate",
+    "platform-permission-set-generate",
+    "platform-metadata-deploy",
+    "platform-metadata-retrieve",
+    "platform-soql-query",
+    "dx-code-analyzer-configure",
+    "dx-code-analyzer-run",
+    "automation-flow-generate"
+  ]
+}

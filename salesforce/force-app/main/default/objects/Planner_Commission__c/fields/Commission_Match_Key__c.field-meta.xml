@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Commission_Match_Key__c</fullName>
+    <description
+  >Exact 18-character planner ID | 18-character project ID | service code. Prevents ambiguous agreements.</description>
+    <inlineHelpText
+  >Exact 18-character planner ID | 18-character project ID | service code. Prevents ambiguous agreements.</inlineHelpText>
+    <label>Commission Match Key</label>
+    <length>150</length>
+    <required>true</required>
+    <type>Text</type>
+    <unique>true</unique>
+</CustomField>

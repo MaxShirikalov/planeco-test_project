@@ -1,0 +1,66 @@
+<template>
+  <lightning-card title="Commission budget (EUR net)">
+    <div class="slds-p-horizontal_medium slds-p-bottom_medium">
+      <lightning-record-view-form
+        record-id={recordId}
+        object-api-name="Planner_Commission__c"
+      >
+        <lightning-output-field
+          field-name="Commission_External_ID__c"
+        ></lightning-output-field>
+        <lightning-output-field
+          field-name="Planner__c"
+        ></lightning-output-field>
+        <lightning-output-field
+          field-name="Project__c"
+        ></lightning-output-field>
+        <lightning-output-field
+          field-name="Service_Code__c"
+        ></lightning-output-field>
+      </lightning-record-view-form>
+      <template lwc:if={ready}>
+        <dl class="slds-list_horizontal slds-wrap">
+          <dt class="slds-size_1-of-2">Budget</dt>
+          <dd class="slds-size_1-of-2">
+            <lightning-formatted-number
+              value={budget}
+              format-style="currency"
+              currency-code="EUR"
+            ></lightning-formatted-number>
+          </dd>
+          <dt class="slds-size_1-of-2">Reserved usage</dt>
+          <dd class="slds-size_1-of-2">
+            <lightning-formatted-number
+              value={used}
+              format-style="currency"
+              currency-code="EUR"
+            ></lightning-formatted-number>
+          </dd>
+          <dt class="slds-size_1-of-2">Remaining</dt>
+          <dd class="slds-size_1-of-2">
+            <lightning-formatted-number
+              value={remaining}
+              format-style="currency"
+              currency-code="EUR"
+            ></lightning-formatted-number>
+          </dd>
+        </dl>
+        <p class="slds-m-top_small">
+          Usage includes pending invoices and signed credits. Payment requires a
+          separate authorized integration.
+        </p>
+      </template>
+      <template lwc:elseif={failed}
+        ><p role="alert">
+          Budget unavailable. Check record and field access.
+        </p></template
+      >
+      <template lwc:else
+        ><lightning-spinner
+          alternative-text="Loading commission budget"
+          size="small"
+        ></lightning-spinner
+      ></template>
+    </div>
+  </lightning-card>
+</template>

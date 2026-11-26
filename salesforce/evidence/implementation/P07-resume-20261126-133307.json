@@ -1,0 +1,22 @@
+{
+  "orgId": "00Dg700000Ry7VJEAZ",
+  "at": "2026-11-26T13:32:55.641980+00:00",
+  "planners": 12,
+  "projects": 50,
+  "commissions": 45,
+  "historyInserted": 0,
+  "historicalStatuses": {
+    "READY_FOR_APPROVAL": 48,
+    "CREDIT_NOTE": 1,
+    "NO_COMMISSION": 5,
+    "NEEDS_PM_APPROVAL_OVER_BUDGET": 4,
+    "PROJECT_CANCELLED_REVIEW": 4,
+    "DUPLICATE": 5
+  },
+  "c038": {
+    "Used_Net__c": 2850,
+    "Remaining_Net__c": -1950
+  },
+  "historyReconciled": true,
+  "totalBudgetEur": 109500
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Source__c</fullName>
+    <description
+  >Source system or CSV fingerprint used to reconcile submissions.</description>
+    <inlineHelpText
+  >Source system or CSV fingerprint used to reconcile submissions.</inlineHelpText>
+    <label>Source</label>
+    <length>100</length>
+    <required>false</required>
+    <type>Text</type>
+</CustomField>

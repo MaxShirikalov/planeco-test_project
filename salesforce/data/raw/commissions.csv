@@ -1,0 +1,46 @@
+commission_id,planner_id,project_id,service,budget_eur_net
+C-001,PL-01,PRJ-0412,Structural,2400
+C-002,PL-02,PRJ-0388,Fire safety,1650
+C-003,PL-03,PRJ-0390,Structural,900
+C-004,PL-04,PRJ-0401,Permit drawings,3200
+C-005,PL-03,PRJ-0377,Structural,1300
+C-006,PL-09,PRJ-0415,Structural,900
+C-007,PL-10,PRJ-0373,Permit drawings,1500
+C-008,PL-08,PRJ-0413,Permit drawings,6000
+C-009,PL-07,PRJ-0419,Structural,2400
+C-010,PL-08,PRJ-0407,Permit drawings,4500
+C-011,PL-06,PRJ-0389,Structural,1500
+C-012,PL-03,PRJ-0414,Structural,1500
+C-013,PL-02,PRJ-0406,Fire safety,1800
+C-014,PL-09,PRJ-0401,Structural,2400
+C-015,PL-12,PRJ-0398,Survey,1800
+C-016,PL-10,PRJ-0374,Permit drawings,900
+C-017,PL-09,PRJ-0396,Structural,1200
+C-018,PL-06,PRJ-0379,Structural,4500
+C-019,PL-07,PRJ-0372,Structural,900
+C-020,PL-09,PRJ-0406,Structural,2400
+C-021,PL-06,PRJ-0414,Structural,2400
+C-022,PL-10,PRJ-0401,Permit drawings,4500
+C-023,PL-02,PRJ-0375,Fire safety,1800
+C-024,PL-08,PRJ-0414,Permit drawings,900
+C-025,PL-01,PRJ-0416,Structural,1800
+C-026,PL-11,PRJ-0406,Thermal insulation,4500
+C-027,PL-05,PRJ-0415,Fire safety,3200
+C-028,PL-11,PRJ-0392,Thermal insulation,650
+C-029,PL-08,PRJ-0392,Permit drawings,1200
+C-030,PL-10,PRJ-0377,Permit drawings,4500
+C-031,PL-01,PRJ-0383,Structural,1800
+C-032,PL-03,PRJ-0417,Structural,1500
+C-033,PL-07,PRJ-0395,Structural,4500
+C-034,PL-02,PRJ-0380,Fire safety,4500
+C-035,PL-07,PRJ-0405,Structural,1800
+C-036,PL-03,PRJ-0397,Structural,6000
+C-037,PL-07,PRJ-0392,Structural,3200
+C-038,PL-04,PRJ-0379,Permit drawings,900
+C-039,PL-03,PRJ-0379,Structural,1500
+C-040,PL-11,PRJ-0384,Thermal insulation,650
+C-041,PL-03,PRJ-0386,Structural,1800
+C-042,PL-01,PRJ-0379,Structural,3200
+C-043,PL-09,PRJ-0393,Structural,2400
+C-044,PL-09,PRJ-0409,Structural,650
+C-045,PL-08,PRJ-0419,Permit drawings,6000

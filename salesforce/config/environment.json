@@ -1,0 +1,9 @@
+{
+  "alias": "planner-dev",
+  "orgId": "00Dg700000Ry7VJEAZ",
+  "myDomainUrl": "https://orgfarm-9472857123-dev-ed.develop.my.salesforce.com",
+  "organizationType": "Developer Edition",
+  "apiVersion": "68.0",
+  "requiredCurrency": "EUR",
+  "repositoryDestination": "https://github.com/MaxShirikalov/planeco-project"
+}

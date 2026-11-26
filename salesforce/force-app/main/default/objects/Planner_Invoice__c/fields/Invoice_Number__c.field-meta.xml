@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Invoice_Number__c</fullName>
+    <description
+  >Preserve the original invoice number. Identity ignores whitespace and letter case only.</description>
+    <inlineHelpText
+  >Preserve the original invoice number. Identity ignores whitespace and letter case only.</inlineHelpText>
+    <label>Invoice Number</label>
+    <length>100</length>
+    <required>true</required>
+    <type>Text</type>
+</CustomField>

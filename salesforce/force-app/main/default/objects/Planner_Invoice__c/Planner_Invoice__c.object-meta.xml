@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deploymentStatus>Deployed</deploymentStatus>
+    <description
+  >The Planner Invoice object retains every submission against its planner and project. Canonical Key uniquely identifies original invoices; duplicates link to them without consuming budget. Assessment, approval and payment remain separate. Financial inputs are immutable; controlled void preserves audit history. Commonly used for exception review.</description>
+    <enableActivities>true</enableActivities>
+    <enableHistory>true</enableHistory>
+    <enableReports>true</enableReports>
+    <enableSearch>true</enableSearch>
+    <label>Planner Invoice</label>
+    <nameField>
+        <displayFormat>PI-{000000}</displayFormat>
+        <label>Planner Invoice Reference</label>
+        <startingNumber>1</startingNumber>
+        <type>AutoNumber</type>
+    </nameField>
+    <pluralLabel>Planner Invoices</pluralLabel>
+    <sharingModel>Private</sharingModel>
+    <visibility>Public</visibility>
+</CustomObject>

@@ -1,0 +1,105 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Assignment: check local setup",
+      "type": "process",
+      "command": "rtk",
+      "args": ["proxy", "python3", "scripts/check_setup.py"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Assignment: verify connected org",
+      "type": "process",
+      "command": "rtk",
+      "args": ["proxy", "python3", "scripts/check_setup.py", "--require-org"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Assignment: format check",
+      "type": "process",
+      "command": "rtk",
+      "args": [
+        "proxy",
+        "/opt/homebrew/opt/node@24/bin/npm",
+        "run",
+        "format:check"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Build phase: validate deployment in planner-dev",
+      "type": "process",
+      "command": "rtk",
+      "args": [
+        "proxy",
+        "/Users/mshirikalovicloud.com/.local/bin/sf",
+        "project",
+        "deploy",
+        "start",
+        "--dry-run",
+        "--source-dir",
+        "force-app",
+        "--target-org",
+        "planner-dev",
+        "--test-level",
+        "RunLocalTests",
+        "--wait",
+        "20"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Build phase: run Apex tests in planner-dev",
+      "type": "process",
+      "command": "rtk",
+      "args": [
+        "proxy",
+        "/Users/mshirikalovicloud.com/.local/bin/sf",
+        "apex",
+        "run",
+        "test",
+        "--target-org",
+        "planner-dev",
+        "--test-level",
+        "RunLocalTests",
+        "--code-coverage",
+        "--result-format",
+        "human",
+        "--output-dir",
+        "evidence/local/apex",
+        "--wait",
+        "20"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Build phase: run Code Analyzer",
+      "type": "process",
+      "command": "rtk",
+      "args": [
+        "proxy",
+        "/Users/mshirikalovicloud.com/.local/bin/sf",
+        "code-analyzer",
+        "run",
+        "--workspace",
+        "force-app",
+        "--target",
+        "force-app",
+        "--rule-selector",
+        "Recommended",
+        "--severity-threshold",
+        "2",
+        "--output-file",
+        "evidence/local/code-analyzer.json"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    }
+  ]
+}
